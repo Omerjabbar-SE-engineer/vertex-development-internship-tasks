@@ -1,0 +1,63 @@
+.todocontainer{
+    border: 1px solid black;
+    width: 50vw;
+    height: 80vh;
+    margin: auto;
+    margin-top: 32px;
+    background-color:#ede9fe;
+    font-family: sans-serif;
+font-weight: 800;
+
+}
+.heading{
+display: flex;
+justify-content: center;
+}
+h4{
+    margin: 10px;
+}
+.t{
+    color: white;
+    font-size: 20px;
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    font-weight: bolder;
+
+}
+.inp input{
+    width: 40vw;
+    display: flex;
+    margin: auto;
+    padding: 6px;
+    border-radius: 12px;
+}
+.savebtn button{
+    width: 40vw;
+    display: flex;
+    justify-content: center;
+     margin: auto;
+     margin-top: 12px;
+    padding: 3px;
+    background-color: #6d28da;
+    color: white;
+   
+}
+
+.savebtn button:hover {
+    background-color: #7e3af2;
+    transition: all 0.3s ease;
+       transform: scale(1.01);
+}
+
+.todo-item{
+    font-weight:500;
+    margin-top: 12px;
+}
+.addremove button{
+margin-left: 10px;
+padding: 2px;
+}
+body{
+        background-color: #f7f5ff;
+}
